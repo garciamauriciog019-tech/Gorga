@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Salud Mental en Jóvenes</title>
+
+    <link rel="stylesheet" href="estilosmenu.css">
+</head>
+
+<body>
+
+<nav class="menu">
+    <ul>
+        <li><a href="#" onclick="mostrar('inicio')">INICIO</a></li>
+
+        <li><a href="#" onclick="mostrar('ansiedad')">
+        ANSIEDAD</a></li>
+
+        <li><a href="#" onclick="mostrar('depresion')">
+        DEPRESIÓN</a></li>
+
+        <li><a href="#" onclick="mostrar('experiencias')">
+        EXPERIENCIAS</a></li>
+
+        <li><a href="#" onclick="mostrar('ayuda')">
+        AYUDA</a></li>
+    </ul>
+</nav>
+
+<div class="contenido">
+
+   
+    <div id="inicio" class="seccion">
+
+        <h1>SALUD MENTAL </h1>
+
+         <img src="D:\PRACTICA 5\saludmental.jpg width="300 height="225">
+
+        <p>
+            La salud mental es fundamental para el bienestar de los jóvenes,
+            ya que influye en la forma en que piensan, sienten y actúan
+            en su vida diaria.
+        </p>
+
+        <p>
+            Actualmente muchos adolescentes enfrentan situaciones difíciles
+            como estrés escolar, problemas familiares, presión social
+            y preocupaciones personales que pueden afectar sus emociones.
+        </p>
+
+        <p>
+            Mantener una buena salud emocional ayuda a mejorar la autoestima,
+            la convivencia con otras personas y el rendimiento escolar.
+        </p>
+
+        <p>
+            Hablar sobre los sentimientos, realizar actividades recreativas,
+            practicar deportes y convivir con amigos o familiares son formas
+            positivas de cuidar la salud mental.
+        </p>
+
+    </div>
+
+   
+    <div id="ansiedad" class="seccion">
+
+        <h2>ANSIEDAD</h2>
+
+        <img src=C:\Users\Usuario\Desktop\mauricio 6to\PPAGINAS WEB\practica5\Ansiedad.webp width="300" height="225">
+
+        <p>
+            La ansiedad es una sensación de preocupación, miedo o nerviosismo
+            que puede aparecer en diferentes situaciones de la vida.
+        </p>
+
+        <p>
+            Algunos jóvenes sienten ansiedad por los exámenes, tareas escolares,
+            problemas familiares, relaciones sociales o por el miedo al fracaso.
+        </p>
+
+        <p>
+            Cuando la ansiedad aumenta demasiado puede provocar síntomas como:
+        </p>
+
+        <ul>
+            <P>Nerviosismo constante</P>
+            <P>Sudoración</P>
+            <P>Dificultad para dormir</P>
+            <P>Falta de concentración</P>
+            <P>Preocupación excesiva</P>
+        </ul>
+
+        
+
+    </div>
+
+    
+    <div id="depresion" class="seccion">
+
+        <h2>DEPRESIÓN</h2>
+
+        <p>
+            La depresión es un problema emocional que provoca tristeza profunda,
+            desánimo y pérdida de interés en actividades que antes eran agradables.
+        </p>
+
+        <p>
+            Muchas veces los jóvenes pueden sentirse solos, incomprendidos
+            o sin motivación debido a problemas personales o emocionales.
+        </p>
+
+        <p>
+            Algunos síntomas de la depresión son:
+        </p>
+
+        <ul>
+            <P>Tristeza constante</P>
+            <P>Cansancio excesivo</P>
+            <P>Falta de motivación</P>
+            <P>Baja autoestima</P>
+            <P>Aislamiento social</P>
+        </ul>
+
+        <p>
+            Para prevenir la depresión se recomienda:
+        </p>
+
+        <ul>
+            <P>Convivir con amigos y familia</P>
+            <P>Realizar hobbies o actividades favoritas</P>
+            <P>Practicar ejercicio físico</P>
+            <P>Expresar las emociones</P>
+            <P>Buscar ayuda profesional si es necesario</P>
+        </ul>
+
+    </div>
+
+   
+    <div id="experiencias" class="seccion">
+
+        <h2>EXPERIENCIAS</h2>
+
+        <p>
+            Muchos jóvenes han logrado mejorar su salud emocional al compartir
+            sus sentimientos y buscar apoyo en personas de confianza.
+        </p>
+
+        <p>
+            Actividades como el deporte, la música, el dibujo, la lectura
+            o convivir con amigos ayudan a reducir el estrés y mejorar
+            el estado de ánimo.
+        </p>
+
+        <p>
+            También es importante recordar que pedir ayuda no es algo malo,
+            sino una forma positiva de cuidar la salud mental.
+        </p>
+
+    </div>
+
+    
+    <div id="ayuda" class="seccion">
+
+        <h2>AYUDA</h2>
+
+        <p>
+            Si una persona se siente triste, preocupada o desmotivada
+            durante mucho tiempo, es importante buscar ayuda emocional.
+        </p>
+
+        <p>
+            Los jóvenes pueden acudir con:
+        </p>
+
+        <ul>
+            <P>Padres o familiares</P>
+            <P>Amigos de confianza</P>
+            <P>Maestros</P>
+            <P>Orientadores escolares</P>
+            <P>Profesionales de la salud</P>
+        </ul>
+
+        <p>
+            Recibir apoyo ayuda a enfrentar mejor los problemas y mejorar
+            el bienestar emocional.
+        </p>
+
+    </div>
+
+</div>
+
+<script>
+
+function mostrar(id){
+
+    var secciones = document.querySelectorAll('.seccion');
+
+    for(var i = 0; i < secciones.length; i++){
+
+        secciones[i].style.display = 'none';
+
+    }
+
+    document.getElementById(id).style.display = 'block';
+}
+
+</script>
+
+</body>
+</html>
+
+
+
+
